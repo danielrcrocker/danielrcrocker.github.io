@@ -114,3 +114,12 @@ main p.lead,
 .nowrap {
   white-space: nowrap;
 }
+
+.press-link {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: .95rem;
+  color: var(--muted);
+  text-align: left;
+}
